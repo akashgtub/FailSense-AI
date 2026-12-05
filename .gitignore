@@ -1,0 +1,114 @@
+
+# =====================================
+# 1. Python Cache Files
+# =====================================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# =====================================
+# 2. Virtual Environments
+# =====================================
+venv/
+venv-kali/
+.env/
+.venv/
+env/
+
+# =====================================
+# 3. Environment Variables & Secrets
+# =====================================
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets.json
+credentials.json
+
+# =====================================
+# 4. Jupyter Notebook
+# =====================================
+.ipynb_checkpoints/
+
+# =====================================
+# 5. IDE & Editor Files
+# =====================================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# =====================================
+# 6. Operating System Files
+# =====================================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# =====================================
+# 7. Logs & Temporary Files
+# =====================================
+*.log
+logs/
+tmp/
+temp/
+*.tmp
+
+# =====================================
+# 8. Machine Learning Generated Files
+# =====================================
+*.pkl
+*.joblib
+*.h5
+*.keras
+*.onnx
+*.pt
+*.pth
+*.model
+
+# =====================================
+# 9. Generated Reports & Outputs
+# =====================================
+outputs/
+reports/generated/
+*.png
+*.jpg
+*.jpeg
+
+# =====================================
+# 10. Testing & Coverage
+# =====================================
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+
+# =====================================
+# 11. Build & Distribution
+# =====================================
+build/
+dist/
+*.egg-info/
+
+# =====================================
+# 12. Dataset Files (Optional)
+# =====================================
+# Uncomment if datasets should not be uploaded
+# data/raw/
+# data/processed/
+
+# =====================================
+# 13. ML Experiment Tracking
+# =====================================
+mlruns/
+wandb/
+lightning_logs/
+
+# =====================================
+# 14. Terraform (If added later)
+# =====================================
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
